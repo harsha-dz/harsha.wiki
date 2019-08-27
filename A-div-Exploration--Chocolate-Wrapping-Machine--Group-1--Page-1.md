@@ -20,27 +20,7 @@ then tape the paper and remove the fully wrapped bar. Look at fig 1.
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+https://p.globalsources.com/IMAGES/PDT/BIG/359/B1167423359.jpg
 
 
 
