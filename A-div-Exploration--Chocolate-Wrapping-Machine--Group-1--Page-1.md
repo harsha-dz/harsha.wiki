@@ -94,6 +94,3 @@ As soon as the wrapping is complete, it is important to inspect the integrity of
 
 
 ## Estimation of Chocolate wrapping machine
-| COST | EXPENDITURE |
-|------|-------------|
-| 123 |  125 |
