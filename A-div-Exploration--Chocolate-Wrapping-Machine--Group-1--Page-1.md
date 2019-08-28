@@ -94,3 +94,13 @@ As soon as the wrapping is complete, it is important to inspect the integrity of
 
 
 ## Estimation of Chocolate wrapping machine
+Product Specification
+|Source |Range|
+|-------|-----|
+|Voltage|220V| 
+|Frequency|50HZ| 
+|Power|700w| 
+|Weight|30kg| 
+|Length| 210cm 
+|Width|50cm| 
+|Height|10cm| 
