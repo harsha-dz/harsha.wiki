@@ -95,12 +95,84 @@ As soon as the wrapping is complete, it is important to inspect the integrity of
 
 ## Estimation of Chocolate wrapping machine
 Product Specification
-|Source |Range|
-|-------|-----|
-|Voltage|220V| 
-|Frequency|50HZ| 
-|Power|700w| 
-|Weight|30kg| 
-|Length| 210cm 
-|Width|50cm| 
-|Height|10cm| 
+
+| Source | Range|
+|------- |--------|
+| Voltage | 220V | 
+| Frequency | 50HZ | 
+| Power | 700w | 
+| Weight | 30kg | 
+| Length | 210cm | 
+| Width | 50cm | 
+| Height | 10cm |  
+
+
+O
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## References:
+### Books
+Yam KL- "Encyclopedia of Packaging Technology", John Wiley & Sons, 2009.
+Soroka W Illustrated Glossary of Packaging Terminology Institute of Packaging Professionals.
+
+-"Customer specific packaging line", published 2003 
+-Riley, S (February 24, 2017). "How much automation do you really need on your packaging line?". Packaging Digest. Retrieved January 5, 2019. 
+- ZHAO (2011). "Design of PLC Control System of New Type Carton Packaging Machine". Light Industry Machinery. 
+- Mahalik, N P (2009). "Processing and packaging automation systems"
