@@ -13,7 +13,7 @@ spins the bar into the machine where the foil will be wrapped. The worker manual
 energy into the system which will begin folding the foil. After the foil wrapping is completed, a
 new bar is placed onto the loading point. As the recently wrapped bar is spun out of the machine,
 a gear will contact a gear track, causing the paper to be folded around the bar. The worker can
-then tape the paper and remove the fully wrapped bar. Look at fig 1.
+then tape the paper and remove the fully wrapped bar. Look at fig 1. [1]
 
 
 
@@ -107,7 +107,11 @@ Product Specification
 | Height | 10cm |  
 
 
-O
+## Outlet design and parameters
+
+
+
+
 
 
 
@@ -172,7 +176,9 @@ O
 Yam KL- "Encyclopedia of Packaging Technology", John Wiley & Sons, 2009.
 Soroka W Illustrated Glossary of Packaging Terminology Institute of Packaging Professionals.
 
--"Customer specific packaging line", published 2003 
--Riley, S (February 24, 2017). "How much automation do you really need on your packaging line?". Packaging Digest. Retrieved January 5, 2019. 
-- ZHAO (2011). "Design of PLC Control System of New Type Carton Packaging Machine". Light Industry Machinery. 
-- Mahalik, N P (2009). "Processing and packaging automation systems"
+- "Customer specific packaging line", published 2009
+- Riley, S (February 24, 2017). "How much automation do you really need on your packaging line?". Packaging Digest. Retrieved January 5, 2019.[1] 
+- ZHAO (2011). "Design of PLC Control System of New Type Carton Packaging Machine". Light Industry Machinery.[2] 
+- Mahalik, N P (2009). "Processing and packaging automation systems".[3] 
+- Soroka, W, "Fundamentals of Packaging Technology", Chapter 19 – Packaging Machinery, IoPP, 2002.
+- Henry J R, "Packaging Machinery Handbook", 2012.
