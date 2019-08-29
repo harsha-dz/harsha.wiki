@@ -27,7 +27,7 @@ then tape the paper and remove the fully wrapped bar. Look at fig 1. [1]
 ## Ways of Wrapping a chocolate
 ***
 
-There are many different ways how to pack a chocolate. There are as follows
+There are many different ways how to pack a chocolate. They are as follows
 1. Banding
 2.Sleeve Wrapping
 3.Fold Wrapping
@@ -78,7 +78,7 @@ _Step Two:_ Wrapping the Chocolates
 There are different types of wrappers that you can use in the wrapping process.The wrapping process follows different wrapping stages. As chocolate reaches the wrapping stage, the machine automatically wraps it into a wrapper.The wrapper may be in the form of a foil, polythene, or a fold piece of paper.
 
 _Step Three:_ Cutting the Chocolates Wrappers
-After wrapping the chocolate, it moves it to the next stage where the machine will cut the wrappers to size according to size of chocolate and use the resource in an efficient manner and pointing that not much wrapper is wasted.
+After wrapping the chocolate, it moves it to the next stage where the machine will cut the wrappers to size according to size of chocolate and use the resource in an efficient manner and make a easy way . Meanwhile pointing that not much wrapper is wasted.
 After that it moves the wrapped chocolates on to the sealing stage.
 
 _Step Four:_ Sealing the Chocolate Wrappers
@@ -86,7 +86,7 @@ At this point, the machine will automatically seal the loose ends of the chocola
 The sealing may be in form of laser heating, or the use of glue.Sealing is made such that not much heat makes damage of chocolate.
 
 _Step Five:_ Printing the Chocolate Wrappers
-The wrapping process comes to an end with the decoration of the wrappers.The printers make different impressions and designs on the wrappers.It also includes the manufacturing and expiry dates on the wrappers. more attractive designs make the customer to buy that chocolate .
+The wrapping process comes to an end with the decoration of the wrappers.The printers make different impressions and designs on the wrappers.It also includes the manufacturing and expiry dates on the wrappers. More attractive designs make the customer to buy that chocolate .Designing people can make the wrapper so attractive and can also include cartooning to have an easy notice to the children.
 
 _Step Six:_ Packaging the Chocolate
 As soon as the wrapping is complete, it is important to inspect the integrity of the wrapper.The wrappers should have complete seals that are easy to open.
@@ -182,3 +182,17 @@ Soroka W Illustrated Glossary of Packaging Terminology Institute of Packaging Pr
 - Mahalik, N P (2009). "Processing and packaging automation systems".[3] 
 - Soroka, W, "Fundamentals of Packaging Technology", Chapter 19 – Packaging Machinery, IoPP, 2002.
 - Henry J R, "Packaging Machinery Handbook", 2012.
+
+Video References:
+-https://www.loeschpack.com/packaging-machines/cartoning-machines.html
+-https://www.indiamart.com/proddetail/horizontal-flow-wrap-machine-1217355973.html
+
+
+
+
+                                               #  THANK YOU
+Represented by Group 1 :
+-Jayesh
+-Sultan
+-Harshith
+-Harsha
